@@ -1,0 +1,2326 @@
+[
+ {
+  "module": "Advertise",
+  "action": "advLog",
+  "path": "Advertise/advLog",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Advertise",
+  "action": "getAllSchoolAdvertise",
+  "path": "Advertise/getAllSchoolAdvertise",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Advertise",
+  "action": "recordAdvInfo",
+  "path": "Advertise/recordAdvInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Advertise",
+  "action": "sdkAdvLog",
+  "path": "Advertise/sdkAdvLog",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Affiche",
+  "action": "add",
+  "path": "Affiche/add",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Affiche",
+  "action": "detail",
+  "path": "Affiche/detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Affiche",
+  "action": "getAfficheComment",
+  "path": "Affiche/getAfficheComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Affiche",
+  "action": "getAfficheScope",
+  "path": "Affiche/getAfficheScope",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Affiche",
+  "action": "getClubSignRecord",
+  "path": "Affiche/getClubSignRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Affiche",
+  "action": "getList",
+  "path": "Affiche/getList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "answerOneQuestion",
+  "path": "Answer/answerOneQuestion",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "getGymList",
+  "path": "Answer/getGymList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "paperAnswerDetail",
+  "path": "Answer/paperAnswerDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "studentAnswerListV330",
+  "path": "Answer/studentAnswerListV330",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "studentHistoryScore",
+  "path": "Answer/studentHistoryScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "teacherAnswerList",
+  "path": "Answer/teacherAnswerList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "transcript",
+  "path": "Answer/transcript",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Answer",
+  "action": "transcriptV330",
+  "path": "Answer/transcriptV330",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "AppGame",
+  "action": "gameList",
+  "path": "AppGame/gameList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Appoint",
+  "action": "getAllSchoolFitClass",
+  "path": "Appoint/getAllSchoolFitClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Appoint",
+  "action": "getSchoolFitClass",
+  "path": "Appoint/getSchoolFitClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Appoint",
+  "action": "getSchoolFitClassDetail",
+  "path": "Appoint/getSchoolFitClassDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Appoint",
+  "action": "getStudentClass",
+  "path": "Appoint/getStudentClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Appoint",
+  "action": "setOffAppointment",
+  "path": "Appoint/setOffAppointment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Appoint",
+  "action": "setOnAppointment",
+  "path": "Appoint/setOnAppointment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "addCommentV220",
+  "path": "Article/addCommentV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "addLaudV220",
+  "path": "Article/addLaudV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "delCommentV220",
+  "path": "Article/delCommentV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "delLaudV220",
+  "path": "Article/delLaudV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "detail",
+  "path": "Article/detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "matchList",
+  "path": "Article/matchList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "recommendList",
+  "path": "Article/recommendList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "subjectArticleList",
+  "path": "Article/subjectArticleList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Article",
+  "action": "subjectCategoryList",
+  "path": "Article/subjectCategoryList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Club",
+  "action": "applyClub",
+  "path": "Club/applyClub",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Club",
+  "action": "clubMemberSearch",
+  "path": "Club/clubMemberSearch",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Club",
+  "action": "getClubDetails",
+  "path": "Club/getClubDetails",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Club",
+  "action": "getClubList",
+  "path": "Club/getClubList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Club",
+  "action": "getMemberList",
+  "path": "Club/getMemberList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Club",
+  "action": "getMyClub",
+  "path": "Club/getMyClub",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Comment",
+  "action": "getMoralityComment",
+  "path": "Comment/getMoralityComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Comment",
+  "action": "getTeachingComment",
+  "path": "Comment/getTeachingComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Comment",
+  "action": "setMoralityComment",
+  "path": "Comment/setMoralityComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Comment",
+  "action": "setTeachingComment",
+  "path": "Comment/setTeachingComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseDocument",
+  "action": "category_list",
+  "path": "CourseDocument/category_list",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseDocument",
+  "action": "document_list",
+  "path": "CourseDocument/document_list",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "auth",
+  "path": "CourseStatuses2/auth",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "comment",
+  "path": "CourseStatuses2/comment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "commentDetail",
+  "path": "CourseStatuses2/commentDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "course_range",
+  "path": "CourseStatuses2/course_range",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "del",
+  "path": "CourseStatuses2/del",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "message_list",
+  "path": "CourseStatuses2/message_list",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "postStatuses",
+  "path": "CourseStatuses2/postStatuses",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "reply",
+  "path": "CourseStatuses2/reply",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "statusesDetail",
+  "path": "CourseStatuses2/statusesDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "statusesList",
+  "path": "CourseStatuses2/statusesList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "CourseStatuses2",
+  "action": "stick",
+  "path": "CourseStatuses2/stick",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Discover",
+  "action": "getListV276",
+  "path": "Discover/getListV276",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Discover",
+  "action": "getSchoolServiceMoreV277",
+  "path": "Discover/getSchoolServiceMoreV277",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Discover",
+  "action": "getSchoolServiceV330",
+  "path": "Discover/getSchoolServiceV330",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Discover",
+  "action": "getUnreadMessageNumV330",
+  "path": "Discover/getUnreadMessageNumV330",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Faq",
+  "action": "category",
+  "path": "Faq/category",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "FitnessTest",
+  "action": "getResultList",
+  "path": "FitnessTest/getResultList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "FitnessTest",
+  "action": "getStudentList",
+  "path": "FitnessTest/getStudentList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "FitnessTest",
+  "action": "getTask",
+  "path": "FitnessTest/getTask",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "FitnessTest",
+  "action": "getTaskDetail",
+  "path": "FitnessTest/getTaskDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "FitnessTest",
+  "action": "subjectList",
+  "path": "FitnessTest/subjectList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "FitnessTest",
+  "action": "uploadResult",
+  "path": "FitnessTest/uploadResult",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Game",
+  "action": "getGameCategory",
+  "path": "Game/getGameCategory",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Game",
+  "action": "getGameList",
+  "path": "Game/getGameList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Game",
+  "action": "getRank",
+  "path": "Game/getRank",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Game",
+  "action": "getSharePointsV148",
+  "path": "Game/getSharePointsV148",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Game",
+  "action": "getTotalPrize",
+  "path": "Game/getTotalPrize",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Game",
+  "action": "verifyPassword",
+  "path": "Game/verifyPassword",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "General",
+  "action": "getAllShareImgSlogan",
+  "path": "General/getAllShareImgSlogan",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Home",
+  "action": "getBannerAndRecommend",
+  "path": "Home/getBannerAndRecommend",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Index",
+  "action": "faq",
+  "path": "Index/faq",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Index",
+  "action": "faqList",
+  "path": "Index/faqList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Login",
+  "action": "checkAppRedirect",
+  "path": "Login/checkAppRedirect",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Login",
+  "action": "getCodeV300",
+  "path": "Login/getCodeV300",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Login",
+  "action": "h5_slipcode",
+  "path": "Login/h5_slipcode",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Login",
+  "action": "quickAuthStudent",
+  "path": "Login/quickAuthStudent",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Login",
+  "action": "quickLoginV339",
+  "path": "Login/quickLoginV339",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Message",
+  "action": "allListV220",
+  "path": "Message/allListV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Message",
+  "action": "commentV220",
+  "path": "Message/commentV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Message",
+  "action": "laudV220",
+  "path": "Message/laudV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Message",
+  "action": "official",
+  "path": "Message/official",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Message",
+  "action": "officialV210",
+  "path": "Message/officialV210",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Message",
+  "action": "schoolMessage",
+  "path": "Message/schoolMessage",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Message",
+  "action": "unreadMessageNumV220",
+  "path": "Message/unreadMessageNumV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "More",
+  "action": "getClubSignRecord",
+  "path": "More/getClubSignRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "My",
+  "action": "getSignupPoints",
+  "path": "My/getSignupPoints",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Plan",
+  "action": "endExam",
+  "path": "Plan/endExam",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Plan",
+  "action": "startExam",
+  "path": "Plan/startExam",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Points",
+  "action": "index",
+  "path": "Points/index",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Practice",
+  "action": "bankList",
+  "path": "Practice/bankList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Practice",
+  "action": "endPractice",
+  "path": "Practice/endPractice",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Practice",
+  "action": "getPracticeStatus",
+  "path": "Practice/getPracticeStatus",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Practice",
+  "action": "startPractice",
+  "path": "Practice/startPractice",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "PrivateLetter",
+  "action": "deletePrivateLetter",
+  "path": "PrivateLetter/deletePrivateLetter",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "PrivateLetter",
+  "action": "detail",
+  "path": "PrivateLetter/detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "PrivateLetter",
+  "action": "send",
+  "path": "PrivateLetter/send",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Question",
+  "action": "getVideoInfo",
+  "path": "Question/getVideoInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Question",
+  "action": "questionFeedback",
+  "path": "Question/questionFeedback",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Report",
+  "action": "appLog",
+  "path": "Report/appLog",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Report",
+  "action": "getOssSign",
+  "path": "Report/getOssSign",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "appointRobotSports",
+  "path": "Robot/appointRobotSports",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "cancelAppointRobot",
+  "path": "Robot/cancelAppointRobot",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "checkTermCert",
+  "path": "Robot/checkTermCert",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "generateSportsCert",
+  "path": "Robot/generateSportsCert",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "getArAppointPeriodTime",
+  "path": "Robot/getArAppointPeriodTime",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "getArAppointPlan",
+  "path": "Robot/getArAppointPlan",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "getSportsCertList",
+  "path": "Robot/getSportsCertList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "robotAppointDetail",
+  "path": "Robot/robotAppointDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "robotProcessList",
+  "path": "Robot/robotProcessList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "robotSportsReport",
+  "path": "Robot/robotSportsReport",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Robot",
+  "action": "studentRobotAppointList",
+  "path": "Robot/studentRobotAppointList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Rule",
+  "action": "newRunning",
+  "path": "Rule/newRunning",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "addRunComplain",
+  "path": "Run/addRunComplain",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "getDeepknowInfo",
+  "path": "Run/getDeepknowInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "getGeeInfo",
+  "path": "Run/getGeeInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "getRank",
+  "path": "Run/getRank",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "getTimestampV278",
+  "path": "Run/getTimestampV278",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "getTotalRank",
+  "path": "Run/getTotalRank",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "recordDetailV270",
+  "path": "Run/recordDetailV270",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "runScore",
+  "path": "Run/runScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "setRunLocationRecord",
+  "path": "Run/setRunLocationRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "setRunZone",
+  "path": "Run/setRunZone",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "stopFreeRunV220",
+  "path": "Run/stopFreeRunV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "stopRunV278",
+  "path": "Run/stopRunV278",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run",
+  "action": "uploadRunRecord",
+  "path": "Run/uploadRunRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "addSchFaceInfo",
+  "path": "Run2/addSchFaceInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "addUserRelDevice",
+  "path": "Run2/addUserRelDevice",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "allRecordList",
+  "path": "Run2/allRecordList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "beforeRunV260",
+  "path": "Run2/beforeRunV260",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "checkSlipCode",
+  "path": "Run2/checkSlipCode",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "checkUserDeviceV278",
+  "path": "Run2/checkUserDeviceV278",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "checkUserPassword",
+  "path": "Run2/checkUserPassword",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "faceVerify",
+  "path": "Run2/faceVerify",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "getCaptureStatus",
+  "path": "Run2/getCaptureStatus",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "getDeviceCheckInfo",
+  "path": "Run2/getDeviceCheckInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "getStudentVenaPoint",
+  "path": "Run2/getStudentVenaPoint",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "getVenaPointInfo",
+  "path": "Run2/getVenaPointInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "getZfbFaceVerifyRecord",
+  "path": "Run2/getZfbFaceVerifyRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "gyroscope",
+  "path": "Run2/gyroscope",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "reportCheating",
+  "path": "Run2/reportCheating",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "simVerify",
+  "path": "Run2/simVerify",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Run2",
+  "action": "updateZfbStatus",
+  "path": "Run2/updateZfbStatus",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "RunActivity",
+  "action": "detail",
+  "path": "RunActivity/detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "RunActivity",
+  "action": "rank",
+  "path": "RunActivity/rank",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "RunStat",
+  "action": "adjustTermStat",
+  "path": "RunStat/adjustTermStat",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "RunStat",
+  "action": "getAllScore",
+  "path": "RunStat/getAllScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "RunStat",
+  "action": "getMyTermScore",
+  "path": "RunStat/getMyTermScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Running",
+  "action": "applyFreeRun",
+  "path": "Running/applyFreeRun",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "RunningData",
+  "action": "classStudentList",
+  "path": "RunningData/classStudentList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "RunningData",
+  "action": "termDataNew",
+  "path": "RunningData/termDataNew",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "getAcademyList",
+  "path": "School/getAcademyList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "getGymTeacherList",
+  "path": "School/getGymTeacherList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "getMajorList",
+  "path": "School/getMajorList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "getMyAdminClass",
+  "path": "School/getMyAdminClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "getMyGymClass",
+  "path": "School/getMyGymClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "nearbySchool",
+  "path": "School/nearbySchool",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "setClass",
+  "path": "School/setClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "School",
+  "action": "setGymClass",
+  "path": "School/setGymClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "downloadReport",
+  "path": "SchoolAdmin/downloadReport",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "getModuleV277",
+  "path": "SchoolAdmin/getModuleV277",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "getTermClassHead",
+  "path": "SchoolAdmin/getTermClassHead",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "getTermClassList",
+  "path": "SchoolAdmin/getTermClassList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "getTermClassStudent",
+  "path": "SchoolAdmin/getTermClassStudent",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "getTermClassStudentRecord",
+  "path": "SchoolAdmin/getTermClassStudentRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "getTermClassStudentScore",
+  "path": "SchoolAdmin/getTermClassStudentScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "home",
+  "path": "SchoolAdmin/home",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdmin",
+  "action": "loginAdmin",
+  "path": "SchoolAdmin/loginAdmin",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SchoolAdminList",
+  "action": "main",
+  "path": "SchoolAdminList/main",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Signin",
+  "action": "getSigninLog",
+  "path": "Signin/getSigninLog",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Signin",
+  "action": "getSinginListV278",
+  "path": "Signin/getSinginListV278",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Signin",
+  "action": "setRunArea",
+  "path": "Signin/setRunArea",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Signin",
+  "action": "signin",
+  "path": "Signin/signin",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "checkLepaoPwd",
+  "path": "SmartCup/checkLepaoPwd",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "cupUseRecord",
+  "path": "SmartCup/cupUseRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "getTips",
+  "path": "SmartCup/getTips",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "openCupById",
+  "path": "SmartCup/openCupById",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "queryNearbyCup",
+  "path": "SmartCup/queryNearbyCup",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "queryOpenCupPwd",
+  "path": "SmartCup/queryOpenCupPwd",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "refreshCupState",
+  "path": "SmartCup/refreshCupState",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "sendOpenCupPwd",
+  "path": "SmartCup/sendOpenCupPwd",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "setOpenCupPwd",
+  "path": "SmartCup/setOpenCupPwd",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "SmartCup",
+  "action": "stopUseCup",
+  "path": "SmartCup/stopUseCup",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "addComment",
+  "path": "Statuses/addComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "addLaud",
+  "path": "Statuses/addLaud",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "cancelHot",
+  "path": "Statuses/cancelHot",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "del",
+  "path": "Statuses/del",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "delComment",
+  "path": "Statuses/delComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "delLaud",
+  "path": "Statuses/delLaud",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "detailV220",
+  "path": "Statuses/detailV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "freshUploadCert",
+  "path": "Statuses/freshUploadCert",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "getSchoolComment",
+  "path": "Statuses/getSchoolComment",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "getVideoInfo",
+  "path": "Statuses/getVideoInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "hotV300",
+  "path": "Statuses/hotV300",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "joinBlacklist",
+  "path": "Statuses/joinBlacklist",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "joinStatusesHot",
+  "path": "Statuses/joinStatusesHot",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "postV210",
+  "path": "Statuses/postV210",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "replyDetail",
+  "path": "Statuses/replyDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "schoolTopicList",
+  "path": "Statuses/schoolTopicList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "timelineV220",
+  "path": "Statuses/timelineV220",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "topicDetail",
+  "path": "Statuses/topicDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "topicList",
+  "path": "Statuses/topicList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "userReport",
+  "path": "Statuses/userReport",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Statuses",
+  "action": "videoUploadCert",
+  "path": "Statuses/videoUploadCert",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StatusesVideo",
+  "action": "getPlayVideo",
+  "path": "StatusesVideo/getPlayVideo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StatusesVideo",
+  "action": "getStatusesVideoList",
+  "path": "StatusesVideo/getStatusesVideoList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StatusesVideo",
+  "action": "setPlayCount",
+  "path": "StatusesVideo/setPlayCount",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "afficheList",
+  "path": "StudentClub/afficheList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "clubDetail",
+  "path": "StudentClub/clubDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "clubMemberList",
+  "path": "StudentClub/clubMemberList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "createTeam",
+  "path": "StudentClub/createTeam",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "getNowRecord",
+  "path": "StudentClub/getNowRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "joinTeam",
+  "path": "StudentClub/joinTeam",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "matchList",
+  "path": "StudentClub/matchList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "memberSignin",
+  "path": "StudentClub/memberSignin",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "myClub",
+  "path": "StudentClub/myClub",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "outTeam",
+  "path": "StudentClub/outTeam",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "replaceMatch",
+  "path": "StudentClub/replaceMatch",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "signinList",
+  "path": "StudentClub/signinList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "signinRecordList",
+  "path": "StudentClub/signinRecordList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "teamDetail",
+  "path": "StudentClub/teamDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentClub",
+  "action": "uploadSroce",
+  "path": "StudentClub/uploadSroce",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse",
+  "action": "addToFavorite",
+  "path": "StudentCourse/addToFavorite",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse",
+  "action": "cancleCourse",
+  "path": "StudentCourse/cancleCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse",
+  "action": "cancleTheFavorite",
+  "path": "StudentCourse/cancleTheFavorite",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse",
+  "action": "detail",
+  "path": "StudentCourse/detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse",
+  "action": "evaluateCourse",
+  "path": "StudentCourse/evaluateCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse",
+  "action": "myCourse",
+  "path": "StudentCourse/myCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse",
+  "action": "takeCourse",
+  "path": "StudentCourse/takeCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse2",
+  "action": "course_cate",
+  "path": "StudentCourse2/course_cate",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse2",
+  "action": "home",
+  "path": "StudentCourse2/home",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse2",
+  "action": "listCourse",
+  "path": "StudentCourse2/listCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse2",
+  "action": "myCourse",
+  "path": "StudentCourse2/myCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentCourse2",
+  "action": "myFavoriteCourse",
+  "path": "StudentCourse2/myFavoriteCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentSignin2",
+  "action": "listCourse",
+  "path": "StudentSignin2/listCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "StudentSignin2",
+  "action": "signin",
+  "path": "StudentSignin2/signin",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "System",
+  "action": "advConfig",
+  "path": "System/advConfig",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "System",
+  "action": "getIp",
+  "path": "System/getIp",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "classPlanList",
+  "path": "Teacher/classPlanList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "classPlanStudentList",
+  "path": "Teacher/classPlanStudentList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "classPlanStudentRecord",
+  "path": "Teacher/classPlanStudentRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "getGymStudent",
+  "path": "Teacher/getGymStudent",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "getItemDetails",
+  "path": "Teacher/getItemDetails",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "getStudentPartyTeacher",
+  "path": "Teacher/getStudentPartyTeacher",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "getStudentScoreTeacher",
+  "path": "Teacher/getStudentScoreTeacher",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "getTeacherGymClass",
+  "path": "Teacher/getTeacherGymClass",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Teacher",
+  "action": "studentFitnessStand",
+  "path": "Teacher/studentFitnessStand",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse",
+  "action": "courseList",
+  "path": "TeacherCourse/courseList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse",
+  "action": "detail",
+  "path": "TeacherCourse/detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse",
+  "action": "getFitnessScoreV330",
+  "path": "TeacherCourse/getFitnessScoreV330",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse",
+  "action": "myCourse",
+  "path": "TeacherCourse/myCourse",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "courseList",
+  "path": "TeacherCourse2/courseList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "detail",
+  "path": "TeacherCourse2/detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "editScore",
+  "path": "TeacherCourse2/editScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "edit_monitor",
+  "path": "TeacherCourse2/edit_monitor",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "getStudentGymScore",
+  "path": "TeacherCourse2/getStudentGymScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "move_student",
+  "path": "TeacherCourse2/move_student",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "pass_code",
+  "path": "TeacherCourse2/pass_code",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "setCustomScore",
+  "path": "TeacherCourse2/setCustomScore",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "setScoreStat",
+  "path": "TeacherCourse2/setScoreStat",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "studentGrades",
+  "path": "TeacherCourse2/studentGrades",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "studentList",
+  "path": "TeacherCourse2/studentList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherCourse2",
+  "action": "studentScoreDetail",
+  "path": "TeacherCourse2/studentScoreDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin",
+  "action": "finishSignin",
+  "path": "TeacherSignin/finishSignin",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin",
+  "action": "getSigninAddr",
+  "path": "TeacherSignin/getSigninAddr",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin",
+  "action": "getSigninDraft",
+  "path": "TeacherSignin/getSigninDraft",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "addSignin",
+  "path": "TeacherSignin2/addSignin",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "deleteSign",
+  "path": "TeacherSignin2/deleteSign",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "refreshQrcode",
+  "path": "TeacherSignin2/refreshQrcode",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "setStudentSigninStatus",
+  "path": "TeacherSignin2/setStudentSigninStatus",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "signinList",
+  "path": "TeacherSignin2/signinList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "signinSetting",
+  "path": "TeacherSignin2/signinSetting",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "statistics",
+  "path": "TeacherSignin2/statistics",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "studentList",
+  "path": "TeacherSignin2/studentList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeacherSignin2",
+  "action": "studentSigninRecord",
+  "path": "TeacherSignin2/studentSigninRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeachingPlan",
+  "action": "getCategory",
+  "path": "TeachingPlan/getCategory",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeachingPlan",
+  "action": "getCategoryDetail",
+  "path": "TeachingPlan/getCategoryDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "TeachingPlan",
+  "action": "setTeachingPlanResult",
+  "path": "TeachingPlan/setTeachingPlanResult",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "cancel",
+  "path": "User/cancel",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "getChildUser",
+  "path": "User/getChildUser",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "getDuibaLoginUrl",
+  "path": "User/getDuibaLoginUrl",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "getPointsRecord",
+  "path": "User/getPointsRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "getPrivateLetterAcceptType",
+  "path": "User/getPrivateLetterAcceptType",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "getRelationList",
+  "path": "User/getRelationList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "hxInfo",
+  "path": "User/hxInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "myZone",
+  "path": "User/myZone",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "scanArCode",
+  "path": "User/scanArCode",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "statusesVideoAuth",
+  "path": "User/statusesVideoAuth",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "toBlacklist",
+  "path": "User/toBlacklist",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "toRelation",
+  "path": "User/toRelation",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "User",
+  "action": "updatePrivateLetterAcceptType",
+  "path": "User/updatePrivateLetterAcceptType",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserAccount",
+  "action": "bindAccount",
+  "path": "UserAccount/bindAccount",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserAccount",
+  "action": "checkPwd",
+  "path": "UserAccount/checkPwd",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserAccount",
+  "action": "getQRCodeInfo",
+  "path": "UserAccount/getQRCodeInfo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserAccount",
+  "action": "resetPhone",
+  "path": "UserAccount/resetPhone",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserAccount",
+  "action": "resetPwd",
+  "path": "UserAccount/resetPwd",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserAccount",
+  "action": "unbindAccount",
+  "path": "UserAccount/unbindAccount",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserLog",
+  "action": "uploadAuthOpenLog",
+  "path": "UserLog/uploadAuthOpenLog",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserLog",
+  "action": "uploadWelfareCenterLog",
+  "path": "UserLog/uploadWelfareCenterLog",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserPoint",
+  "action": "pointRule",
+  "path": "UserPoint/pointRule",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserPoint",
+  "action": "totalRank",
+  "path": "UserPoint/totalRank",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "UserRank",
+  "action": "rankList",
+  "path": "UserRank/rankList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Vacate2",
+  "action": "askForLeave",
+  "path": "Vacate2/askForLeave",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Vacate2",
+  "action": "checkVacate",
+  "path": "Vacate2/checkVacate",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Vacate2",
+  "action": "studentVacateDetail",
+  "path": "Vacate2/studentVacateDetail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Vacate2",
+  "action": "studentVacateList",
+  "path": "Vacate2/studentVacateList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Vacate2",
+  "action": "teacherVacateList",
+  "path": "Vacate2/teacherVacateList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Vacate2",
+  "action": "teacherVacateStat",
+  "path": "Vacate2/teacherVacateStat",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "elseSearch",
+  "path": "Video/elseSearch",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getMoreHotVideo",
+  "path": "Video/getMoreHotVideo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getMoreVideo",
+  "path": "Video/getMoreVideo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getNextList",
+  "path": "Video/getNextList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getNextVideoList",
+  "path": "Video/getNextVideoList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getPlayVideo",
+  "path": "Video/getPlayVideo",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getVideoFavorite",
+  "path": "Video/getVideoFavorite",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getVideoList",
+  "path": "Video/getVideoList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "getVideoRecord",
+  "path": "Video/getVideoRecord",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "giveLike",
+  "path": "Video/giveLike",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "has_learn",
+  "path": "Video/has_learn",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "learn_detail",
+  "path": "Video/learn_detail",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "learn_list",
+  "path": "Video/learn_list",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "play_progress",
+  "path": "Video/play_progress",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "schoolVideoList",
+  "path": "Video/schoolVideoList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "sign_learn",
+  "path": "Video/sign_learn",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "videoFavorite",
+  "path": "Video/videoFavorite",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "videoList",
+  "path": "Video/videoList",
+  "source": "ids",
+  "third_party": false
+ },
+ {
+  "module": "Video",
+  "action": "videoSearch",
+  "path": "Video/videoSearch",
+  "source": "ids",
+  "third_party": false
+ }
+]

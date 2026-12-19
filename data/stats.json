@@ -1,0 +1,19 @@
+{
+ "file": "classes.dex",
+ "bytes": 58508064,
+ "candidate_tables": 14,
+ "string_ids_tables": 1,
+ "string_ids_unresolved": 6,
+ "string_ids_entries": 59825,
+ "unresolved_entries": 306840,
+ "strings_from_ids": 57678,
+ "strings_from_data_scan": 366729,
+ "strings_unique": 262792,
+ "endpoints_total": 346,
+ "endpoints_business": 332,
+ "modules_business": 60,
+ "endpoints_third_party": 14,
+ "urls": 305,
+ "class_descriptors": 57711,
+ "zh_strings": 4660
+}

@@ -1,0 +1,22 @@
+{
+ "apk": "9463D5F0222DC2D16C33B4C96BD03A51.apk",
+ "size": 183846804,
+ "sha256": "48f0b9a90e3844db2fec8e11ec7d7ee836fa5338d12917e7c85023c259a68c5b",
+ "package": "com.lptiyu.tanke",
+ "versionName": "4.3.1",
+ "versionStringInDex": "4.3.0.299",
+ "classes_dex_size": 58508064,
+ "packer": {
+  "family": "ijiami/kwprotect",
+  "classes": 4,
+  "shell_end_offset": "0x2604",
+  "assets": [
+   "assets/ijiami_1011.VData",
+   "assets/zlsioh.dat"
+  ],
+  "native": [
+   "libijiami_1011.so",
+   "libKwProtectSDK.so"
+  ]
+ }
+}

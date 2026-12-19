@@ -1,0 +1,454 @@
+{
+ "Advertise": [
+  "advLog",
+  "getAllSchoolAdvertise",
+  "recordAdvInfo",
+  "sdkAdvLog"
+ ],
+ "Affiche": [
+  "add",
+  "detail",
+  "getAfficheComment",
+  "getAfficheScope",
+  "getClubSignRecord",
+  "getList"
+ ],
+ "Answer": [
+  "answerOneQuestion",
+  "getGymList",
+  "paperAnswerDetail",
+  "studentAnswerListV330",
+  "studentHistoryScore",
+  "teacherAnswerList",
+  "transcript",
+  "transcriptV330"
+ ],
+ "AppGame": [
+  "gameList"
+ ],
+ "Appoint": [
+  "getAllSchoolFitClass",
+  "getSchoolFitClass",
+  "getSchoolFitClassDetail",
+  "getStudentClass",
+  "setOffAppointment",
+  "setOnAppointment"
+ ],
+ "Article": [
+  "addCommentV220",
+  "addLaudV220",
+  "delCommentV220",
+  "delLaudV220",
+  "detail",
+  "matchList",
+  "recommendList",
+  "subjectArticleList",
+  "subjectCategoryList"
+ ],
+ "Club": [
+  "applyClub",
+  "clubMemberSearch",
+  "getClubDetails",
+  "getClubList",
+  "getMemberList",
+  "getMyClub"
+ ],
+ "Comment": [
+  "getMoralityComment",
+  "getTeachingComment",
+  "setMoralityComment",
+  "setTeachingComment"
+ ],
+ "CourseDocument": [
+  "category_list",
+  "document_list"
+ ],
+ "CourseStatuses2": [
+  "auth",
+  "comment",
+  "commentDetail",
+  "course_range",
+  "del",
+  "message_list",
+  "postStatuses",
+  "reply",
+  "statusesDetail",
+  "statusesList",
+  "stick"
+ ],
+ "Discover": [
+  "getListV276",
+  "getSchoolServiceMoreV277",
+  "getSchoolServiceV330",
+  "getUnreadMessageNumV330"
+ ],
+ "Faq": [
+  "category"
+ ],
+ "FitnessTest": [
+  "getResultList",
+  "getStudentList",
+  "getTask",
+  "getTaskDetail",
+  "subjectList",
+  "uploadResult"
+ ],
+ "Game": [
+  "getGameCategory",
+  "getGameList",
+  "getRank",
+  "getSharePointsV148",
+  "getTotalPrize",
+  "verifyPassword"
+ ],
+ "General": [
+  "getAllShareImgSlogan"
+ ],
+ "Home": [
+  "getBannerAndRecommend"
+ ],
+ "Index": [
+  "faq",
+  "faqList"
+ ],
+ "Login": [
+  "checkAppRedirect",
+  "getCodeV300",
+  "h5_slipcode",
+  "quickAuthStudent",
+  "quickLoginV339"
+ ],
+ "Message": [
+  "allListV220",
+  "commentV220",
+  "laudV220",
+  "official",
+  "officialV210",
+  "schoolMessage",
+  "unreadMessageNumV220"
+ ],
+ "More": [
+  "getClubSignRecord"
+ ],
+ "My": [
+  "getSignupPoints"
+ ],
+ "Plan": [
+  "endExam",
+  "startExam"
+ ],
+ "Points": [
+  "index"
+ ],
+ "Practice": [
+  "bankList",
+  "endPractice",
+  "getPracticeStatus",
+  "startPractice"
+ ],
+ "PrivateLetter": [
+  "deletePrivateLetter",
+  "detail",
+  "send"
+ ],
+ "Question": [
+  "getVideoInfo",
+  "questionFeedback"
+ ],
+ "Report": [
+  "appLog",
+  "getOssSign"
+ ],
+ "Robot": [
+  "appointRobotSports",
+  "cancelAppointRobot",
+  "checkTermCert",
+  "generateSportsCert",
+  "getArAppointPeriodTime",
+  "getArAppointPlan",
+  "getSportsCertList",
+  "robotAppointDetail",
+  "robotProcessList",
+  "robotSportsReport",
+  "studentRobotAppointList"
+ ],
+ "Rule": [
+  "newRunning"
+ ],
+ "Run": [
+  "addRunComplain",
+  "getDeepknowInfo",
+  "getGeeInfo",
+  "getRank",
+  "getTimestampV278",
+  "getTotalRank",
+  "recordDetailV270",
+  "runScore",
+  "setRunLocationRecord",
+  "setRunZone",
+  "stopFreeRunV220",
+  "stopRunV278",
+  "uploadRunRecord"
+ ],
+ "Run2": [
+  "addSchFaceInfo",
+  "addUserRelDevice",
+  "allRecordList",
+  "beforeRunV260",
+  "checkSlipCode",
+  "checkUserDeviceV278",
+  "checkUserPassword",
+  "faceVerify",
+  "getCaptureStatus",
+  "getDeviceCheckInfo",
+  "getStudentVenaPoint",
+  "getVenaPointInfo",
+  "getZfbFaceVerifyRecord",
+  "gyroscope",
+  "reportCheating",
+  "simVerify",
+  "updateZfbStatus"
+ ],
+ "RunActivity": [
+  "detail",
+  "rank"
+ ],
+ "RunStat": [
+  "adjustTermStat",
+  "getAllScore",
+  "getMyTermScore"
+ ],
+ "Running": [
+  "applyFreeRun"
+ ],
+ "RunningData": [
+  "classStudentList",
+  "termDataNew"
+ ],
+ "School": [
+  "getAcademyList",
+  "getGymTeacherList",
+  "getMajorList",
+  "getMyAdminClass",
+  "getMyGymClass",
+  "nearbySchool",
+  "setClass",
+  "setGymClass"
+ ],
+ "SchoolAdmin": [
+  "downloadReport",
+  "getModuleV277",
+  "getTermClassHead",
+  "getTermClassList",
+  "getTermClassStudent",
+  "getTermClassStudentRecord",
+  "getTermClassStudentScore",
+  "home",
+  "loginAdmin"
+ ],
+ "SchoolAdminList": [
+  "main"
+ ],
+ "Signin": [
+  "getSigninLog",
+  "getSinginListV278",
+  "setRunArea",
+  "signin"
+ ],
+ "SmartCup": [
+  "checkLepaoPwd",
+  "cupUseRecord",
+  "getTips",
+  "openCupById",
+  "queryNearbyCup",
+  "queryOpenCupPwd",
+  "refreshCupState",
+  "sendOpenCupPwd",
+  "setOpenCupPwd",
+  "stopUseCup"
+ ],
+ "Statuses": [
+  "addComment",
+  "addLaud",
+  "cancelHot",
+  "del",
+  "delComment",
+  "delLaud",
+  "detailV220",
+  "freshUploadCert",
+  "getSchoolComment",
+  "getVideoInfo",
+  "hotV300",
+  "joinBlacklist",
+  "joinStatusesHot",
+  "postV210",
+  "replyDetail",
+  "schoolTopicList",
+  "timelineV220",
+  "topicDetail",
+  "topicList",
+  "userReport",
+  "videoUploadCert"
+ ],
+ "StatusesVideo": [
+  "getPlayVideo",
+  "getStatusesVideoList",
+  "setPlayCount"
+ ],
+ "StudentClub": [
+  "afficheList",
+  "clubDetail",
+  "clubMemberList",
+  "createTeam",
+  "getNowRecord",
+  "joinTeam",
+  "matchList",
+  "memberSignin",
+  "myClub",
+  "outTeam",
+  "replaceMatch",
+  "signinList",
+  "signinRecordList",
+  "teamDetail",
+  "uploadSroce"
+ ],
+ "StudentCourse": [
+  "addToFavorite",
+  "cancleCourse",
+  "cancleTheFavorite",
+  "detail",
+  "evaluateCourse",
+  "myCourse",
+  "takeCourse"
+ ],
+ "StudentCourse2": [
+  "course_cate",
+  "home",
+  "listCourse",
+  "myCourse",
+  "myFavoriteCourse"
+ ],
+ "StudentSignin2": [
+  "listCourse",
+  "signin"
+ ],
+ "System": [
+  "advConfig",
+  "getIp"
+ ],
+ "Teacher": [
+  "classPlanList",
+  "classPlanStudentList",
+  "classPlanStudentRecord",
+  "getGymStudent",
+  "getItemDetails",
+  "getStudentPartyTeacher",
+  "getStudentScoreTeacher",
+  "getTeacherGymClass",
+  "studentFitnessStand"
+ ],
+ "TeacherCourse": [
+  "courseList",
+  "detail",
+  "getFitnessScoreV330",
+  "myCourse"
+ ],
+ "TeacherCourse2": [
+  "courseList",
+  "detail",
+  "editScore",
+  "edit_monitor",
+  "getStudentGymScore",
+  "move_student",
+  "pass_code",
+  "setCustomScore",
+  "setScoreStat",
+  "studentGrades",
+  "studentList",
+  "studentScoreDetail"
+ ],
+ "TeacherSignin": [
+  "finishSignin",
+  "getSigninAddr",
+  "getSigninDraft"
+ ],
+ "TeacherSignin2": [
+  "addSignin",
+  "deleteSign",
+  "refreshQrcode",
+  "setStudentSigninStatus",
+  "signinList",
+  "signinSetting",
+  "statistics",
+  "studentList",
+  "studentSigninRecord"
+ ],
+ "TeachingPlan": [
+  "getCategory",
+  "getCategoryDetail",
+  "setTeachingPlanResult"
+ ],
+ "User": [
+  "cancel",
+  "getChildUser",
+  "getDuibaLoginUrl",
+  "getPointsRecord",
+  "getPrivateLetterAcceptType",
+  "getRelationList",
+  "hxInfo",
+  "myZone",
+  "scanArCode",
+  "statusesVideoAuth",
+  "toBlacklist",
+  "toRelation",
+  "updatePrivateLetterAcceptType"
+ ],
+ "UserAccount": [
+  "bindAccount",
+  "checkPwd",
+  "getQRCodeInfo",
+  "resetPhone",
+  "resetPwd",
+  "unbindAccount"
+ ],
+ "UserLog": [
+  "uploadAuthOpenLog",
+  "uploadWelfareCenterLog"
+ ],
+ "UserPoint": [
+  "pointRule",
+  "totalRank"
+ ],
+ "UserRank": [
+  "rankList"
+ ],
+ "Vacate2": [
+  "askForLeave",
+  "checkVacate",
+  "studentVacateDetail",
+  "studentVacateList",
+  "teacherVacateList",
+  "teacherVacateStat"
+ ],
+ "Video": [
+  "elseSearch",
+  "getMoreHotVideo",
+  "getMoreVideo",
+  "getNextList",
+  "getNextVideoList",
+  "getPlayVideo",
+  "getVideoFavorite",
+  "getVideoList",
+  "getVideoRecord",
+  "giveLike",
+  "has_learn",
+  "learn_detail",
+  "learn_list",
+  "play_progress",
+  "schoolVideoList",
+  "sign_learn",
+  "videoFavorite",
+  "videoList",
+  "videoSearch"
+ ]
+}

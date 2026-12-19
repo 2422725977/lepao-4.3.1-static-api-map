@@ -1,0 +1,100 @@
+[
+ {
+  "module": "Zeus",
+  "action": "init_pangle",
+  "path": "Zeus/init_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "activity_pangle",
+  "path": "Zeus/activity_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "install_pangle",
+  "path": "Zeus/install_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "load_pangle",
+  "path": "Zeus/load_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "resources_pangle",
+  "path": "Zeus/resources_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "server_pangle",
+  "path": "Zeus/server_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "service_pangle",
+  "path": "Zeus/service_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "download_pangle",
+  "path": "Zeus/download_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "pam_pangle",
+  "path": "Zeus/pam_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "ppm_pangle",
+  "path": "Zeus/ppm_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "provider_pangle",
+  "path": "Zeus/provider_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "receiver_pangle",
+  "path": "Zeus/receiver_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "reporter_pangle",
+  "path": "Zeus/reporter_pangle",
+  "source": "data",
+  "third_party": true
+ },
+ {
+  "module": "Zeus",
+  "action": "so_pangle",
+  "path": "Zeus/so_pangle",
+  "source": "data",
+  "third_party": true
+ }
+]
