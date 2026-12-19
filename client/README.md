@@ -1,7 +1,7 @@
-# client/ — 跑步链路调用骨架
+# client/ — 跑步链路客户端（可 dry-run，可真发）
 
-`lepao_client.py` 是 [../docs/04-run-flow.md](../docs/04-run-flow.md) 的可执行版本：
-接口路径、参数键、调用顺序、轨迹统计口径都是真的；**加密/签名与 OSS 凭据形态留 TODO**。
+- `protocol.py`：AES-128-CBC + SignMD5 + 真机指纹头 + `V3Client`（移植自私有仓 `ctbu-lepao`，真机逐字节验证，见 [../docs/09-protocol-port.md](../docs/09-protocol-port.md)）
+- `lepao_client.py`：链路编排 + 轨迹统计，`--dry-run`（默认）/ `--once`（真实发送）
 
 默认 `--dry-run`，只打印请求计划，不发起任何网络调用。
 
@@ -27,9 +27,9 @@ python3 client/lepao_client.py --gateway prod_new
 
 | TODO | 位置 | 缺什么 | 怎么补 |
 |---|---|---|---|
-| `Envelope.encrypt` | 信封加密 | AES 的 key/iv（壳运行时才解出） | 真机 hook 加密入口，抓 key/iv 与一对明密文 |
-| `Envelope.sign` | 外层签名 | 参与排序的字段集合与摘要算法 | 同一处 hook，比对不同字段改动后 sign 的变化 |
-| `getOssSign` 之后 | OSS 直传 | 返回的是 policy 还是 STS、object key 规则 | 抓一次 `Report/getOssSign` 的响应 |
+| ~~`Envelope.encrypt`~~ | 信封加密 | **已解决** | 用 `protocol.encrypt_data`（AES-128-CBC/PKCS7/base64） |
+| ~~`Envelope.sign`~~ | 外层签名 | **已解决** | 键升序拼接 `k+v` + secret → md5（`protocol.sign_md5`） |
+| OSS 直传 | STS | **半解决**：确认是 STS（`WpIndex/getOssSts`），object key 前缀仍按 `track/<uuid>.json` 占位 |
 
 `LepaoClient.call` 在 `dry_run=False` 时会直接 `SystemExit`——这是故意的：
 没有合法的 key/iv 与账号环境，真实发送只会得到签名错误，没有信息量。
