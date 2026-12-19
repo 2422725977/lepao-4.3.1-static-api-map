@@ -15,7 +15,7 @@
 - **能拿到**：332 个业务接口（60 个模块，另有 14 条第三方 SDK 伪命中已剔除）、57,711 个类描述符、305 个 URL、4,660 条中文文案、参数字段名证据
 - **拿不到**：方法体 / 签名算法实现 / 加密常量（这部分在壳的 VMP 与 native 层）
 
-跑步主链路已可执行：加密/签名/请求头移植自私有仓 `ctbu-lepao`（真机逐字节验证），见 [docs/09-protocol-port.md](docs/09-protocol-port.md)。
+跑步主链路已可执行：加密/签名/请求头 + 轨迹生成 + OSS 直传 + `stopRun` 业务体全部到位，见 [docs/09-protocol-port.md](docs/09-protocol-port.md) 与 [docs/10-run-pipeline.md](docs/10-run-pipeline.md)。
 业务 DEX 的方法体字节码拿不到（壳重写了 `class_defs` 索引空间），原因见 [docs/07-missing-parts.md](docs/07-missing-parts.md)；
 可静态拿到的全部在这：明文串、57,711 个类名、332 个接口、参数线索、跑步链路。
 
@@ -33,7 +33,8 @@
 | [docs/06-evidence.md](docs/06-evidence.md) | 证据分级、已核实/未核实、复现命令 |
 | [docs/07-missing-parts.md](docs/07-missing-parts.md) | **没拿到的部分**：VMP 载荷、class_defs 索引空间被重写、smali 为何不可信 |
 | [docs/08-wx-alignment.md](docs/08-wx-alignment.md) | **小程序侧取签名**：wxapkg 解包、sign 扫描、与 4.3.1 对齐表 |
-| [docs/09-protocol-port.md](docs/09-protocol-port.md) | **协议落地**：AES/SignMD5/真机指纹头已移植，`client/` 可 dry-run 也可 `--once` 真发 |
+| [docs/09-protocol-port.md](docs/09-protocol-port.md) | **协议落地**：AES/SignMD5/真机指纹头已移植 |
+| [docs/10-run-pipeline.md](docs/10-run-pipeline.md) | **一次完整跑**：双引擎轨迹 + log_data/step_info + OSS 直传 + stopRun 业务体，`--once` 真发 |
 | [data/endpoints.csv](data/endpoints.csv) | 全量接口 CSV（module,action,path,source,third_party） |
 | [data/modules_table.md](data/modules_table.md) | 按模块分组的完整接口表 |
 | [data/endpoints_by_module.json](data/endpoints_by_module.json) | 同上，JSON |
