@@ -100,7 +100,7 @@ def make_conn(host: str, port: int = 443, timeout: int = 15, proxy: str | None =
     return conn
 
 
-def post_form(conn, path: str, body: bytes, flag: bool = False):
+def post_form(conn, path: str, body: bytes, flag: bool = False, referer: str = ""):
     """真机指纹：头名全小写 + 固定顺序；flag 头仅 loginByCode/stopRunV278 有。"""
     conn.putrequest("POST", path, skip_accept_encoding=True)
     conn.putheader("content-length", str(len(body)))
@@ -108,7 +108,7 @@ def post_form(conn, path: str, body: bytes, flag: bool = False):
     if flag:
         conn.putheader("flag", "[object Boolean]")
     conn.putheader("charset", "utf-8")
-    conn.putheader("referer", REFERER)
+    conn.putheader("referer", referer or REFERER)
     conn.putheader("user-agent", UA)
     conn.putheader("accept-encoding", "gzip, deflate, br" if _brotli else "gzip, deflate")
     conn.endheaders(body)
@@ -136,8 +136,10 @@ def decode_body(raw: bytes, enc: str | None) -> bytes:
 class V3Client:
     def __init__(self, uid, token, school_id, student_num="", card_id="",
                  term_id=0, course_id=0, class_id=0, host="api3.lptiyu.com",
-                 timeout=15, proxy: str | None = None, pace: float = 0.0):
+                 timeout=15, proxy: str | None = None, pace: float = 0.0,
+                 referer: str = ""):
         self.host, self.timeout = host, timeout
+        self.referer = referer
         self.proxy = proxy if proxy is not None else PROXY
         self.pace = pace
         self._last = 0.0
@@ -168,7 +170,7 @@ class V3Client:
         ).encode()
 
         conn = make_conn(self.host, 443, self.timeout, self.proxy)
-        resp = post_form(conn, path, body, flag=flag)
+        resp = post_form(conn, path, body, flag=flag, referer=self.referer)
         raw = resp.read()
         conn.close()
         text = decode_body(raw, resp.getheader("Content-Encoding")).decode("utf-8", "replace")

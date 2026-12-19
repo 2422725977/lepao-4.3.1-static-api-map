@@ -30,14 +30,15 @@ from typing import Any
 import oss as REC
 import protocol
 import track as TRK
+from schools import registry
 
 GATEWAYS = {
-    'prod_api': 'https://api2.lptiyu.com/v3/api.php',
+    'prod_api': 'https://api3.lptiyu.com/v3/api.php',
     'prod_web': 'https://api.lptiyu.com/v3/index.php',
     'prod_new': 'https://goapi.runmefit.cn/api',
     'oss': 'https://oss-cn-hangzhou.aliyuncs.com',
 }
-DEFAULT_HOST = 'api2.lptiyu.com'
+DEFAULT_HOST = 'api3.lptiyu.com'
 APP_VERSION = '4.3.1'
 
 
@@ -124,7 +125,7 @@ class Envelope:
 class LepaoClient:
     def __init__(self, host=DEFAULT_HOST, uid='', token='', school_id='', student_num='',
                  term_id=0, dry_run=True, proxy=None, pace=0.0, engine='template',
-                 distance_km=None, seed=None):
+                 distance_km=None, seed=None, referer=''):
         self.host, self.dry_run, self.engine = host, dry_run, engine
         self.distance_km, self.seed = distance_km, seed
         self.rnd = random.Random(seed)
@@ -135,7 +136,8 @@ class LepaoClient:
         if not dry_run:
             self.v3 = protocol.V3Client(uid=uid, token=token, school_id=school_id,
                                         student_num=student_num, term_id=term_id,
-                                        host=host, proxy=proxy, pace=pace)
+                                        host=host, proxy=proxy, pace=pace,
+                                        referer=referer)
         self.plan: list[dict] = []
 
     # ── 单次调用（dry-run 只记录计划）
@@ -282,12 +284,29 @@ def main() -> int:
     ap.add_argument('--student-num', default=os.environ.get('LEPAO_STUDENT_NUM', ''))
     ap.add_argument('--term-id', type=int, default=int(os.environ.get('LEPAO_TERM_ID', 0) or 0))
     ap.add_argument('--pace', type=float, default=0.0)
+    ap.add_argument('--school', default=os.environ.get('LEPAO_SCHOOL', ''),
+                    help='学校档案 slug（client/schools.json），如 hbsm / ctbu')
     a = ap.parse_args()
 
-    cli = LepaoClient(host=a.host, uid=a.uid, token=a.token, school_id=a.school_id,
+    # 学校档案：--school 提供 host / school_id / Referer / 默认跑量 的一组默认值，
+    # 命令行显式给了参数就以参数为准（便于临时试别的校区）。
+    prof = None
+    if a.school:
+        try:
+            prof = registry.resolve(a.school)
+            print(f"[school] {prof.name} id={prof.school_id} host={prof.host}")
+        except KeyError as e:
+            raise SystemExit(str(e))
+    host = a.host if a.host != DEFAULT_HOST else (prof.host if prof else a.host)
+    school_id = a.school_id or (str(prof.school_id) if prof and prof.school_id else '')
+    referer = prof.referer if prof else ''
+    if prof and not a.distance_km:
+        a.distance_km = prof.distance_km
+
+    cli = LepaoClient(host=host, uid=a.uid, token=a.token, school_id=school_id,
                       student_num=a.student_num, term_id=a.term_id,
                       dry_run=not a.once, pace=a.pace, engine=a.engine,
-                      distance_km=(a.distance_km or None), seed=a.seed)
+                      distance_km=(a.distance_km or None), seed=a.seed, referer=referer)
 
     if a.print_stats:
         tr, meta = cli.build_track(demo_points())
