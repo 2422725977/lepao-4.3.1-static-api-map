@@ -15,6 +15,9 @@
 - **能拿到**：332 个业务接口（60 个模块，另有 14 条第三方 SDK 伪命中已剔除）、57,711 个类描述符、305 个 URL、4,660 条中文文案、参数字段名证据
 - **拿不到**：方法体 / 签名算法实现 / 加密常量（这部分在壳的 VMP 与 native 层）
 
+业务 DEX 的方法体字节码拿不到（壳重写了 `class_defs` 索引空间），原因见 [docs/07-missing-parts.md](docs/07-missing-parts.md)；
+可静态拿到的全部在这：明文串、57,711 个类名、332 个接口、参数线索、跑步链路。
+
 这条链的每一步都有可复现的脚本，见 [docs/02-unpack.md](docs/02-unpack.md) 与 [tools/](tools/)。
 
 ## 目录
@@ -27,6 +30,7 @@
 | [docs/04-run-flow.md](docs/04-run-flow.md) | 跑步链路详解：开始跑→时间戳→OSS→结束→成绩→反作弊 |
 | [docs/05-features.md](docs/05-features.md) | 功能地图：体测、签到、请假、课程、智能杯、机器人代跑等 |
 | [docs/06-evidence.md](docs/06-evidence.md) | 证据分级、已核实/未核实、复现命令 |
+| [docs/07-missing-parts.md](docs/07-missing-parts.md) | **没拿到的部分**：VMP 载荷、class_defs 索引空间被重写、smali 为何不可信 |
 | [data/endpoints.csv](data/endpoints.csv) | 全量接口 CSV（module,action,path,source,third_party） |
 | [data/modules_table.md](data/modules_table.md) | 按模块分组的完整接口表 |
 | [data/endpoints_by_module.json](data/endpoints_by_module.json) | 同上，JSON |
