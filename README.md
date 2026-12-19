@@ -31,6 +31,7 @@
 | [docs/05-features.md](docs/05-features.md) | 功能地图：体测、签到、请假、课程、智能杯、机器人代跑等 |
 | [docs/06-evidence.md](docs/06-evidence.md) | 证据分级、已核实/未核实、复现命令 |
 | [docs/07-missing-parts.md](docs/07-missing-parts.md) | **没拿到的部分**：VMP 载荷、class_defs 索引空间被重写、smali 为何不可信 |
+| [docs/08-wx-alignment.md](docs/08-wx-alignment.md) | **小程序侧取签名**：wxapkg 解包、sign 扫描、与 4.3.1 对齐表 |
 | [data/endpoints.csv](data/endpoints.csv) | 全量接口 CSV（module,action,path,source,third_party） |
 | [data/modules_table.md](data/modules_table.md) | 按模块分组的完整接口表 |
 | [data/endpoints_by_module.json](data/endpoints_by_module.json) | 同上，JSON |
