@@ -34,6 +34,7 @@
 | [docs/07-missing-parts.md](docs/07-missing-parts.md) | **没拿到的部分**：VMP 载荷、class_defs 索引空间被重写、smali 为何不可信 |
 | [docs/08-wx-alignment.md](docs/08-wx-alignment.md) | **小程序侧取签名**：wxapkg 解包、sign 扫描、与 4.3.1 对齐表 |
 | [docs/09-protocol-port.md](docs/09-protocol-port.md) | **协议落地**：AES/SignMD5/真机指纹头已移植 |
+| [docs/11-login-channel.md](docs/11-login-channel.md) | **登录通道实测**：主 API 在 `api3`，H5 学号+密码+验证码可用，v3 `loginByPwd` 存在待参数 |
 | [docs/10-run-pipeline.md](docs/10-run-pipeline.md) | **一次完整跑**：双引擎轨迹 + log_data/step_info + OSS 直传 + stopRun 业务体，`--once` 真发 |
 | [data/endpoints.csv](data/endpoints.csv) | 全量接口 CSV（module,action,path,source,third_party） |
 | [data/modules_table.md](data/modules_table.md) | 按模块分组的完整接口表 |

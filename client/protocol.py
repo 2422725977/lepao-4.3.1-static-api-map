@@ -135,7 +135,7 @@ def decode_body(raw: bytes, enc: str | None) -> bytes:
 # ───────────────────────────── 客户端 ─────────────────────────────
 class V3Client:
     def __init__(self, uid, token, school_id, student_num="", card_id="",
-                 term_id=0, course_id=0, class_id=0, host="api2.lptiyu.com",
+                 term_id=0, course_id=0, class_id=0, host="api3.lptiyu.com",
                  timeout=15, proxy: str | None = None, pace: float = 0.0):
         self.host, self.timeout = host, timeout
         self.proxy = proxy if proxy is not None else PROXY

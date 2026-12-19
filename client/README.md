@@ -3,6 +3,7 @@
 - `protocol.py`：AES-128-CBC + SignMD5 + 真机指纹头 + `V3Client`（移植自私有仓 `ctbu-lepao`，真机逐字节验证，见 [../docs/09-protocol-port.md](../docs/09-protocol-port.md)）
 - `track.py`：双引擎轨迹（template/math）+ `log_data` + `step_info`
 - `oss.py`：`record_file` 命名仿真 + OSS 表单直传
+- `login.py`：H5 学号+密码+验证码登录（ddddocr）、通道探测、session 自检
 - `lepao_client.py`：完整链路编排，`--dry-run`（默认）/ `--once`（真实发送）
 - 许可与修改说明：[LICENSE-NOTICE.md](LICENSE-NOTICE.md)（LRL-1.0，声明块保留）
 
