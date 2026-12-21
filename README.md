@@ -34,6 +34,7 @@
 | [docs/07-missing-parts.md](docs/07-missing-parts.md) | **没拿到的部分**：VMP 载荷、class_defs 索引空间被重写、smali 为何不可信 |
 | [docs/08-wx-alignment.md](docs/08-wx-alignment.md) | **小程序侧取签名**：wxapkg 解包、sign 扫描、与 4.3.1 对齐表 |
 | [docs/09-protocol-port.md](docs/09-protocol-port.md) | **协议落地**：AES/SignMD5/真机指纹头已移植 |
+| [docs/15-vmp-shell-runtime.md](docs/15-vmp-shell-runtime.md) | 4.3.1 包是 VMP 壳包，真机启动即 `signal 9` 自杀（实测证据） |
 | [docs/14-thirdparty-login.md](docs/14-thirdparty-login.md) | 为什么只有 QQ/微信登录 + 从 MMKV/Frida 取 token 的三条路 |
 | [docs/13-login-alternatives.md](docs/13-login-alternatives.md) | 7 条登录路对比（扫码/refresh/短信码/第三方），含 `login_alt.py` |
 | [docs/12-multi-school.md](docs/12-multi-school.md) | **多校适配**：学校档案 `schools.json` + `discover_school.py` 用账号现场认领 school_id |
