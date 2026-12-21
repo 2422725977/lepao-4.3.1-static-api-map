@@ -71,3 +71,18 @@ WpLogin/loginByCode → {"status":0,"info":"参数错误"}      # 同上（等�
 
 工具已在仓库：`client/login.py`（`--probe` 只探测、`--student/--password/--verify/--check` 登录），
 验证码默认 `ddddocr`，也可 `--captcha-out` 存图人工填 `--verify`。
+## 限流（实测，2026-12-21 补）
+
+同一个出口对 `api3.lptiyu.com/v3/api.php` 有**短时突发封禁**：
+
+| 行为 | 结果 |
+|---|---|
+| 单发 `WpLogin/getSchoolInfo`（空参） | `{"status":0,"info":"系统错误"}` |
+| 连发 ≥5 条（间隔 3s 也算） | 之后**全部** `400` + `nginx/1.22.1` 纯 HTML（不是 JSON，`V3Error(400)`） |
+| 静默 ~45~60s 再发单条 | 恢复 200/JSON |
+
+⇒ 结论：
+1. `400` 不等于「方法不存在」，是**网关封口**；方法存在性判断只能等限流窗口过去单发；
+2. 批量探测（discover/枚举）必须 `≥10s/req` 且 4 条停一轮，否则整轮数据全废；
+3. `discover_school.py --workers` 走的是 H5 站（`/index.php`），不受这条封禁影响（实测 3 连发正常），
+   但 v3 侧脚本一律要加节流。
